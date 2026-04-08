@@ -1,0 +1,16 @@
+{
+  "name": "obsidian-trawl-intelligence",
+  "version": "1.0.0",
+  "description": "Obsidian plugin to pull Trawl intelligence reports into your vault",
+  "main": "main.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "obsidian": ">=0.15.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "license": "MIT"
+}

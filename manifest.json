@@ -1,0 +1,9 @@
+{
+  "id": "trawl-intelligence",
+  "name": "Trawl Intelligence Reports",
+  "version": "1.0.0",
+  "description": "Pull intelligence reports from Trawl into your vault",
+  "minAppVersion": "0.15.0",
+  "author": "Trawl",
+  "isDesktopOnly": false
+}
